@@ -5,13 +5,11 @@ RSpec guide you can find [here](https://semaphoreci.com/community/tutorials/gett
 
 Also [Factory Bot](https://www.rubydoc.info/gems/factory_bot/file/GETTING_STARTED.md) for building payloads
 
-There is also a guide in [the Readme file](https://github.com/Teladoc/acceptance_tests_redesign/blob/master/api/README.md) in the API project
-
 ## API Decision table 
+![api_decision_table](https://github.com/PKuravskyi/pet/assets/34237412/2fb8c66b-da31-4488-ba55-67d621e6d55d)
 
 A schema that allows you easily understand if you need to write API tests
 
-![API Decision table](https://github.com/Teladoc/acceptance_tests_redesign/assets/107187126/de59f690-98ca-4735-b907-4d782aac2095)
 
 ## API tests structure
 
@@ -60,7 +58,7 @@ All examples can be found in `_spec` files
 
 Here is an explanation of this point
 
-![Fields and values](https://github.com/Teladoc/acceptance_tests_redesign/assets/107187126/645eab5d-a8f2-449d-ba68-089bbc888ab6)
+![api_1](https://github.com/PKuravskyi/pet/assets/34237412/127f6d62-743f-466e-a174-bfce39074f14)
 
 ## How to write a test
 
